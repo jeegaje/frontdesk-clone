@@ -1,0 +1,247 @@
+* {
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    color: #25396F;
+    background-color: #d3dcf5;
+}
+
+#error {
+    position: relative;
+    height: 100vh;
+}
+
+#error .error {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+}
+
+#error .error-bg {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    overflow: hidden;
+}
+
+#error .error-bg > div {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background-color: #fff;
+}
+
+#error .error-bg > div:nth-child(1) {
+    left: 10%;
+}
+
+#error .error-bg > div:nth-child(2) {
+    left: 20%;
+}
+
+#error .error-bg > div:nth-child(3) {
+    left: 30%;
+}
+
+#error .error-bg > div:nth-child(4) {
+    left: 40%;
+}
+
+#error .error-bg > div:nth-child(5) {
+    left: 50%;
+}
+
+#error .error-bg > div:nth-child(6) {
+    left: 60%;
+}
+
+#error .error-bg > div:nth-child(7) {
+    left: 70%;
+}
+
+#error .error-bg > div:nth-child(8) {
+    left: 80%;
+}
+
+#error .error-bg > div:nth-child(9) {
+    left: 90%;
+}
+
+#error .error-bg > div:after {
+    content: "";
+    position: absolute;
+    top: 0px;
+    left: -0.5px;
+    -webkit-transform: translateY(-160px);
+    -ms-transform: translateY(-160px);
+    transform: translateY(-160px);
+    height: 160px;
+    width: 2px;
+    background-color: #39cccc;
+}
+
+@-webkit-keyframes drop {
+    90% {
+        height: 20px;
+    }
+    100% {
+        height: 160px;
+        -webkit-transform: translateY(calc(100vh + 160px));
+        transform: translateY(calc(100vh + 160px));
+    }
+}
+
+@keyframes drop {
+    90% {
+        height: 20px;
+    }
+    100% {
+        height: 160px;
+        -webkit-transform: translateY(calc(100vh + 160px));
+        transform: translateY(calc(100vh + 160px));
+    }
+}
+
+#error .error-bg > div:nth-child(1):after {
+    -webkit-animation: drop 3s infinite linear;
+    animation: drop 3s infinite linear;
+    -webkit-animation-delay: 0.2s;
+    animation-delay: 0.2s;
+}
+
+#error .error-bg > div:nth-child(2):after {
+    -webkit-animation: drop 2s infinite linear;
+    animation: drop 2s infinite linear;
+    -webkit-animation-delay: 0.7s;
+    animation-delay: 0.7s;
+}
+
+#error .error-bg > div:nth-child(3):after {
+    -webkit-animation: drop 3s infinite linear;
+    animation: drop 3s infinite linear;
+    -webkit-animation-delay: 0.9s;
+    animation-delay: 0.9s;
+}
+
+#error .error-bg > div:nth-child(4):after {
+    -webkit-animation: drop 2s infinite linear;
+    animation: drop 2s infinite linear;
+    -webkit-animation-delay: 1.2s;
+    animation-delay: 1.2s;
+}
+
+#error .error-bg > div:nth-child(5):after {
+    -webkit-animation: drop 3s infinite linear;
+    animation: drop 3s infinite linear;
+    -webkit-animation-delay: 0.2s;
+    animation-delay: 0.2s;
+}
+
+#error .error-bg > div:nth-child(6):after {
+    -webkit-animation: drop 2s infinite linear;
+    animation: drop 2s infinite linear;
+    -webkit-animation-delay: 1s;
+    animation-delay: 1s;
+}
+
+#error .error-bg > div:nth-child(7):after {
+    -webkit-animation: drop 3s infinite linear;
+    animation: drop 3s infinite linear;
+    -webkit-animation-delay: 0.9s;
+    animation-delay: 0.9s;
+}
+
+#error .error-bg > div:nth-child(8):after {
+    -webkit-animation: drop 2s infinite linear;
+    animation: drop 2s infinite linear;
+    -webkit-animation-delay: 0.5s;
+    animation-delay: 0.5s;
+}
+
+#error .error-bg > div:nth-child(9):after {
+    -webkit-animation: drop 3s infinite linear;
+    animation: drop 3s infinite linear;
+    -webkit-animation-delay: 0.8s;
+    animation-delay: 0.8s;
+}
+
+.error {
+    width: 100%;
+    text-align: center;
+}
+
+.error .error-title {
+    height: 200px;
+    line-height: 210px;
+}
+
+.error .error-title h1 {
+    font-family: "Oswald", sans-serif;
+    font-size: 188px;
+    font-weight: 700;
+    margin: 0px;
+    text-shadow: 5px 5px 0px #39cccc;
+}
+
+.error h2 {
+    font-family: "Oswald", sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 1.6px;
+    text-shadow: 3px 3px 0px #39cccc;
+}
+
+.error p {
+    font-family: "Lato", sans-serif;
+    color: #25396F;
+    font-weight: 600;
+    line-height: 1.5;
+    font-size: 1.2rem;
+    margin: 2rem 0;
+}
+
+.error a {
+    letter-spacing: 1px;
+    font-family: "Lato", sans-serif;
+    padding: 10px 30px;
+    display: inline-block;
+    color: #25396F;
+    font-weight: 600;
+    text-transform: uppercase;
+    -webkit-box-shadow: 0px 0px 0px 2px #25396F, 2px 2px 0px 2px #39cccc;
+    box-shadow: 0px 0px 0px 2px #25396F, 2px 2px 0px 2px #39cccc;
+    text-decoration: none;
+    -webkit-transition: 0.2s all;
+    transition: 0.2s all;
+}
+
+.error a:hover {
+    background-color: #39cccc;
+    -webkit-box-shadow: 0px 0px 0px 0px #25396F, 0px 0px 0px 2px #39cccc;
+    box-shadow: 0px 0px 0px 0px #25396F, 0px 0px 0px 2px #39cccc;
+}
+
+@media only screen and (max-width: 480px) {
+    .error .error-title {
+        height: 122px;
+        line-height: 122px;
+    }
+    .error .error-title h1 {
+        font-size: 122px;
+    }
+    .error h2 {
+        font-size: 26px;
+    }
+}

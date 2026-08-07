@@ -1,0 +1,29 @@
+body {
+    background-color: #fff;
+}
+#form {
+    height: 100vh;
+    overflow-x: hidden;
+}
+#form #form-right {
+    background: url(../../images/bg/form.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100%;
+}
+#form #form-left {
+    padding: 2rem 8rem;
+    height: 100%;
+    
+}
+@media screen and (max-width: 767px) {
+    #form #form-left {
+        padding: 2rem 5rem;
+    }
+}
+@media screen and (max-width: 576px) {
+    #form #form-left {
+        padding: 4rem 3rem;
+    }
+}
